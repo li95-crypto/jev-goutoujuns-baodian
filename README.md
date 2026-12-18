@@ -1,7 +1,6 @@
 # jev-国产恋爱宝典（Windows · V1.0.5）
 
-> GitHub 仓库名：`jev-国产恋爱宝典`。
-> 面向公众的仓库首页文档草案 —— 请审查后再决定是否上传。
+> GitHub 仓库：`https://github.com/li95-crypto/jev-goutoujuns-baodian`
 
 一个 Windows 桌面聊天回复辅助：读取聊天窗口里的新消息，用可插拔的「判断模型 + 回复话术包」生成 3 条候选回复，浮在桌面供你点选。**只填入输入框，绝不自动发送**。
 
