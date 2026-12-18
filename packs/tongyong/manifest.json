@@ -1,0 +1,18 @@
+{
+  "id": "tongyong",
+  "name": "通用话术",
+  "source_label": "通用",
+  "version": "V1.0-placeholder",
+  "status": "placeholder",
+  "description": "朋友、家人、自定义关系等没有专门内容包时的兜底来源。",
+  "fallback": true,
+  "priority": 0,
+  "relationships": {"exact": [], "contains": []},
+  "core": "core.md",
+  "max_modules": 1,
+  "max_chars": 900,
+  "default_scenarios": ["general"],
+  "scenarios": {
+    "general": {"title": "通用回应", "file": "scenarios/general.md", "priority": 10, "tags": []}
+  }
+}

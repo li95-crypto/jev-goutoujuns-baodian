@@ -1,0 +1,35 @@
+{
+  "id": "lianai-baodian",
+  "name": "恋爱宝典",
+  "source_label": "恋爱宝典",
+  "version": "V1.0-draft",
+  "status": "draft_rewrite",
+  "description": "依据开源恋爱大师（yu-ai-agent / LoveApp）公开的系统定位与三篇问答重写的话术包初稿，仅供对比；非官方原文。",
+  "priority": 80,
+  "relationships": {
+    "exact": ["romantic partners", "romantic", "couple", "恋人", "情侣", "伴侣", "对象"],
+    "contains": ["恋人", "情侣", "男朋友", "女朋友", "伴侣", "恋爱"]
+  },
+  "core": "core.md",
+  "max_modules": 2,
+  "max_chars": 2200,
+  "default_scenarios": ["emotion", "romance"],
+  "scenarios": {
+    "conflict": {"title": "争吵与和解", "file": "scenarios/conflict.md", "priority": 90,
+      "tags": ["吵架", "争吵", "生气", "冷战", "不理我", "道歉", "错了", "对不起", "凶我", "原谅", "矛盾", "又忘"]},
+    "emotion": {"title": "情绪承接与焦虑", "file": "scenarios/emotion.md", "priority": 85,
+      "tags": ["难过", "委屈", "不开心", "累了", "好累", "压力", "焦虑", "烦", "想哭", "哭了", "失眠", "心情不好", "崩溃", "难受"]},
+    "romance": {"title": "关心、浪漫与惊喜", "file": "scenarios/romance.md", "priority": 70,
+      "tags": ["想你", "喜欢", "爱", "约会", "见面", "浪漫", "惊喜", "礼物", "纪念日", "周末", "一起", "抱抱", "亲亲", "馋"]},
+    "future": {"title": "未来规划与承诺", "file": "scenarios/future.md", "priority": 75,
+      "tags": ["以后", "未来", "结婚", "规划", "打算", "什么时候", "长期", "异地", "买房", "见家长", "承诺"]},
+    "self": {"title": "保持自我与依赖边界", "file": "scenarios/self.md", "priority": 65,
+      "tags": ["黏人", "依赖", "没安全感", "查岗", "空间", "兴趣爱好", "朋友", "自我", "独立", "管得严", "控制"]},
+    "flaw": {"title": "指出缺点与沟通改进", "file": "scenarios/flaw.md", "priority": 65,
+      "tags": ["缺点", "毛病", "改", "习惯", "熬夜", "打游戏", "拖延", "说了几次", "不满意", "问题"]},
+    "single": {"title": "单身、相识与相亲", "file": "scenarios/single.md", "priority": 60,
+      "tags": ["单身", "脱单", "认识", "怎么追", "相亲", "交友", "线上", "约会软件", "吸引力", "魅力", "暗恋", "搭讪"]},
+    "married": {"title": "婚后分工、姻亲与消费", "file": "scenarios/married.md", "priority": 70,
+      "tags": ["婚后", "结婚后", "家务", "婆婆", "岳母", "公婆", "家里人", "消费", "工资", "理财", "孩子", "分工"]}
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "id": "houheixue-xiangshang",
+  "name": "厚黑学 · 向上篇",
+  "source_label": "厚黑学 · 向上篇",
+  "version": "V1.0-placeholder",
+  "status": "placeholder",
+  "description": "V1.0 占位骨架：待用户后续提供厚黑学文本后替换；当前仅含原创的通用向上沟通原则。",
+  "priority": 95,
+  "relationships": {
+    "exact": ["boss", "leader", "manager", "上级领导", "上级", "领导", "上司", "老板"],
+    "contains": ["领导", "上级", "上司", "boss", "老板"]
+  },
+  "core": "core.md",
+  "max_modules": 2,
+  "max_chars": 1800,
+  "default_scenarios": ["commitment"],
+  "scenarios": {
+    "report": {"title": "向上汇报与同步", "file": "scenarios/report.md", "priority": 85,
+      "tags": ["汇报", "进展", "情况", "结果", "完成了", "说一下", "报告", "简报", "同步一下", "怎么样"]},
+    "request": {"title": "请示、申请与要资源", "file": "scenarios/request.md", "priority": 80,
+      "tags": ["资源", "预算", "支持", "审批", "签字", "同意", "请示", "申请", "要人", "要钱", "批准", "协调"]},
+    "commitment": {"title": "期限、承诺与交付", "file": "scenarios/commitment.md", "priority": 90,
+      "tags": ["明天", "什么时候", "期限", "截止", "能完成", "交付", "方案", "保证", "尽快", "给我", "来得及"]},
+    "blame": {"title": "被批评、追问与补救", "file": "scenarios/blame.md", "priority": 78,
+      "tags": ["批评", "做错", "问题", "责任", "失误", "搞砸", "不满意", "怎么回事", "为什么", "不行"]}
+  }
+}

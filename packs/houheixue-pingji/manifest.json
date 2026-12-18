@@ -1,0 +1,27 @@
+{
+  "id": "houheixue-pingji",
+  "name": "厚黑学 · 平级篇",
+  "source_label": "厚黑学 · 平级篇",
+  "version": "V1.0-placeholder",
+  "status": "placeholder",
+  "description": "V1.0 占位骨架：待用户后续提供厚黑学文本后替换；当前仅含原创的通用平级职场沟通原则。",
+  "priority": 90,
+  "relationships": {
+    "exact": ["colleagues", "colleague", "coworkers", "同事", "同僚", "平级", "同级"],
+    "contains": ["同事", "同僚", "平级", "同级"]
+  },
+  "core": "core.md",
+  "max_modules": 2,
+  "max_chars": 1800,
+  "default_scenarios": ["commitment"],
+  "scenarios": {
+    "commitment": {"title": "平级协作与承诺边界", "file": "scenarios/commitment.md", "priority": 85,
+      "tags": ["帮我", "帮忙", "改一下", "做一下", "明天", "今天", "能不能", "方便吗", "拜托", "加班", "换班", "需求", "截止", "急"]},
+    "refuse": {"title": "婉拒与替代方案", "file": "scenarios/refuse.md", "priority": 80,
+      "tags": ["不行", "没空", "拒绝", "不想", "没法", "推掉", "做不了", "不归我", "你自己"]},
+    "credit": {"title": "分工、功劳与留痕", "file": "scenarios/credit.md", "priority": 70,
+      "tags": ["功劳", "汇报", "表扬", "成果", "项目", "方案", "谁做", "分工", "收到", "同步"]},
+    "conflict": {"title": "分歧、背锅与责任", "file": "scenarios/conflict.md", "priority": 75,
+      "tags": ["生气", "意见", "不同意", "矛盾", "背锅", "责任", "吵", "凭什么", "甩锅", "投诉"]}
+  }
+}
